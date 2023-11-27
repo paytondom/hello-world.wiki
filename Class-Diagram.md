@@ -1,4 +1,6 @@
 # First Sketch of our Wireframe 
+![image](https://github.com/paytondom/hello-world/assets/143349207/d7e17e33-1407-4fa6-b0ad-319ade3683ee)
+
 ![image](https://github.com/paytondom/hello-world/assets/143349207/c4d29efe-7000-43b6-8bac-7cfddf1ef152)
 Above is the sketch of a wireframe of the Millikin page if it were to be converted to a phone. 
 # Answering the Questions!
